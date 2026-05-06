@@ -1,0 +1,4 @@
+language,data,system,top_k,MRR@5,Recall@100,run_file
+en,dummy,BM25_title,100,1.0,1.0,runs/bm25_dummy_dev_title.trec
+en,dummy,BM25_abstract,100,1.0,1.0,runs/bm25_dummy_dev_abstract.trec
+en,dummy,BM25_title_abstract,100,1.0,1.0,runs/bm25_dummy_dev_title_abstract.trec

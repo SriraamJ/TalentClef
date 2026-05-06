@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Mac
+.DS_Store
+
+# Hugging Face / secrets
+.env
+*.token
+
+# Official gated dataset files should not be committed
+data/*.json
+!data/dummy_collection.json
+!data/dummy_dev.json
+
+# Cache folders
+.cache/
+hf_cache/

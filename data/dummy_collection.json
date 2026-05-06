@@ -1,0 +1,17 @@
+[
+  {
+    "pubkey": "paper_001",
+    "title": "Exercise reduces depression symptoms",
+    "abstract": "This study investigates the effect of physical exercise on depression and mental health."
+  },
+  {
+    "pubkey": "paper_002",
+    "title": "Climate change affects crop yield",
+    "abstract": "This paper studies how global warming and climate change reduce agricultural productivity."
+  },
+  {
+    "pubkey": "paper_003",
+    "title": "Vaccination prevents infectious disease",
+    "abstract": "We analyze vaccine effectiveness against viral infection and public health outcomes."
+  }
+]

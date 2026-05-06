@@ -1,0 +1,9 @@
+0 Q0 paper_001 1 1.969448 NASA_BM25_abstract
+0 Q0 paper_002 2 0.510826 NASA_BM25_abstract
+0 Q0 paper_003 3 0.000000 NASA_BM25_abstract
+1 Q0 paper_002 1 1.021651 NASA_BM25_abstract
+1 Q0 paper_003 2 0.000000 NASA_BM25_abstract
+1 Q0 paper_001 3 0.000000 NASA_BM25_abstract
+2 Q0 paper_003 1 0.000000 NASA_BM25_abstract
+2 Q0 paper_002 2 0.000000 NASA_BM25_abstract
+2 Q0 paper_001 3 0.000000 NASA_BM25_abstract

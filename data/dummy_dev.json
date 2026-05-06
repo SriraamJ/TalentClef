@@ -1,0 +1,17 @@
+[
+  {
+    "index": 0,
+    "pubkey": "paper_001",
+    "text": "New study says physical exercise can reduce depression."
+  },
+  {
+    "index": 1,
+    "pubkey": "paper_002",
+    "text": "Climate change may lower crop production."
+  },
+  {
+    "index": 2,
+    "pubkey": "paper_003",
+    "text": "Vaccines help prevent infectious diseases."
+  }
+]

@@ -1,0 +1,2 @@
+language,split,data,system,encoder,model_name,backend,top_k,MRR@5,Recall@100,run_file
+en,dev,dummy,DENSE_hash_title_abstract,hash,hash,numpy,100,1.0,1.0,runs\dense_hash_dummy_dev_title_abstract.trec

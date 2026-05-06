@@ -1,0 +1,28 @@
+# Team registration for CLEF CheckThat! 2026 — Task 1
+# Fill in all fields, then run: python validate_team.py
+
+# Must exactly match the name under which you registered for CLEF CheckThat! Task 1
+team_name = "NASA"
+
+# Your assigned track number (1–5)
+track = 2
+
+[[members]]
+name = "Nusaiba Ahmed"
+immatriculation_number = "12309245"
+github_username = "nusaibaahmed4871-lgtm"
+
+[[members]]
+name = "Nayma Alam"
+immatriculation_number = "12512103"
+github_username = "nayma5"
+
+[[members]]
+name = "Sakthi Vignesh Ramasamy"
+immatriculation_number = "12450474"
+github_username = "Sakthi-vignesh058"
+
+[[members]]
+name = "Sriraam Jaisankar"
+immatriculation_number = "12450475"
+github_username = "SriraamJ"
